@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: hiresphere
+
+  profiles:
+    active: dev

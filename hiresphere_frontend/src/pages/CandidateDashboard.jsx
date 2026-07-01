@@ -1,0 +1,21 @@
+import { Outlet } from "react-router-dom";
+import CandidateDashboardSidebar from "../components/candidateDashboard/CandidateDashboardSidebar";
+
+const CandidateDashboard = () => {
+  return (
+    <div className="flex flex-col sm:flex-row p-5 gap-5 min-h-140 mb-10">
+      {/* Sidebar */}
+      <div className="w-full sm:w-64 shrink-0">
+        <CandidateDashboardSidebar />
+      </div>
+
+      {/* Content */}
+      <div className="flex-1 p-5 shadow-lg rounded-2xl">
+        <Outlet />
+      </div>
+
+    </div>
+  );
+};
+
+export default CandidateDashboard;
